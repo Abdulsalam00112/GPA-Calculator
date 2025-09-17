@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>CGPA Calculator</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="heading">
+        <h2>
+          GPA Calculator <img src="assets/icons8-calculator-100.png" alt="" />
+        </h2>
+        <div class="field">
+          <ol class="list">
+            <li>
+              <input
+                type="text"
+                name="couses"
+                class="course"
+                placeholder="Add the name of the Course"
+              />
+              <input
+                type="number"
+                name="Unit"
+                class="unit"
+                placeholder="Add the course Unit"
+              />
+              <select name="grades" id="select">
+                <option value="5">A</option>
+                <option value="4">B</option>
+                <option value="3">C</option>
+                <option value="2">D</option>
+                <option value="1">E</option>
+                <option value="0">F</option>
+              </select>
+            </li>
+          </ol>
+
+          <div>
+            <button onclick="add()" class="btnAdd">Add</button>
+          </div>
+        </div>
+      </div>
+      <button class="resultBtn">Result</button>
+      <div id="message"></div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

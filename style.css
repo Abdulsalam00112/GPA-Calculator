@@ -1,0 +1,163 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  background: linear-gradient(135deg, rgb(68, 218, 205), rgb(226, 115, 248));
+  width: 100%;
+  min-height: 100vh;
+  padding: 10px;
+}
+
+.heading {
+  width: 100%;
+  max-width: 540px;
+  background-color: #f5f7fa;
+  margin: 100px auto 20px;
+  padding: 40px 30px 70px;
+  border-radius: 10px;
+}
+
+.heading h2 {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+.heading img {
+  width: 50px;
+  margin-left: 10px;
+}
+
+.field {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 20px;
+  justify-content: center;
+}
+
+
+
+.course {
+  padding: 15px;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-weight: 14px;
+  width: 200px;
+  background-color: rgb(63, 63, 156);
+  border-radius: 30px;
+  color: white;
+}
+
+#course::placeholder{
+  color: white;
+  opacity: 0.5;
+}
+
+.unit {
+  width: 100px;
+  padding: 15px;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-weight: 14px;
+  background-color: White;
+  border-radius: 20px;
+  color: black;
+  margin-left: 10px;
+}
+
+ol li{
+  padding-top: 10px;
+}
+
+ol li span{
+    position: absolute;
+    margin-left: 20px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: rgb(63, 63, 156);
+    line-height: 40px;
+    text-align: center;
+    cursor: pointer;
+}
+
+ol li span:hover{
+background: #edeef0;
+border-radius: 50%;
+}
+
+#unit::placeholder {
+  color: black;
+  opacity: 0.5;
+}
+
+select {
+  padding: 15px;
+  background: transparent;
+  border: none;
+  outline: none;
+  font-weight: 14px;
+  background: rgb(63, 63, 156);
+  border-radius: 10px;
+  color: white;
+  margin-left: 10px;
+}
+
+.btnAdd {
+  position: relative;
+color: black;
+  border-radius: 100%;
+  padding: 10px;
+  border-color: transparent;
+  cursor: pointer;
+  background-color: white;
+  text-align: center;
+  top: 10px;
+}
+
+.btnAdd:hover{
+  background-color: rgb(226, 188, 118);
+}
+
+.btnCalculate {
+  margin-top: 20px;
+}
+
+.resultBtn{
+  position: absolute;
+  left: 35%;
+  background-color: rgb(97, 97, 255);
+  padding: 12px;
+  width: 30%;
+  border-radius: 20px;
+  border: 1px solid #fff;
+  color: white;
+  opacity: 1;
+  font-weight: bolder;
+  cursor: pointer;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.resultBtn:hover{
+  background-color: rgb(91, 91, 168);
+}
+
+#message{
+  background-color: white;
+  
+  width:15vw;
+ margin: 80px auto;
+ height: 10vh;
+ text-align: center;
+ border-radius: 20px;
+font-weight: bolder;
+font-size: 19px;
+outline: none;
+}
