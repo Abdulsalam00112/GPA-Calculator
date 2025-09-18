@@ -132,17 +132,19 @@ color: black;
 
 .resultBtn{
   position: absolute;
-  left: 35%;
-  background-color: rgb(97, 97, 255);
+  left: 47%;
+  background-color: rgb(63, 63, 156);
   padding: 12px;
-  width: 30%;
+  width: fit-content;
   border-radius: 20px;
   border: 1px solid #fff;
   color: white;
   opacity: 1;
   font-weight: bolder;
   cursor: pointer;
-  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 20px;
+  word-spacing: 20px;
 }
 
 .resultBtn:hover{
@@ -161,3 +163,4 @@ font-weight: bolder;
 font-size: 19px;
 outline: none;
 }
+
