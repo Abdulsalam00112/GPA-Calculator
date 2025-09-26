@@ -2,7 +2,7 @@ let list = document.querySelector(".list");
 let resultBtn = document.querySelector(".resultBtn");
 let select = document.getElementById("select");
 let course = document.querySelector(".course");
-
+const refreshBtn = document.querySelector(".refreshBtn")
 function add() {
   // create a new li
   let li = document.createElement("li");
@@ -27,15 +27,7 @@ function add() {
 
   let selectResult = select.value;
   let newSelectResult = newSelect.value;
-  // if ((selectResult = select.value)) {
-  //   console.log(selectResult);
-  // }
-  // if ((newSelectResult = newSelect.value)) {
-  //   console.log(newSelectResult);
-  // } else {
-  //   console.log(newSelect.value);
-  // }
-
+  
   //  Delete Button
   let span = document.createElement("span");
   span.innerHTML = "\u00d7";
@@ -61,29 +53,37 @@ let select = document.querySelectorAll("#select");
   let unit = document.querySelectorAll(".unit");
   let message = document.getElementById("message")
 
-if(unit=== " "){
-  alert("Please input the course unit")
-}else {
+
   let totalUnits = 0;
   let totalPoints = 0;
   
   
-  let s = select
+
   
   for (let i = 0; i < unit.length; i++) {
-    let unitValue = parseInt(unit[i].value);
-     let selectValue = parseInt(select[i].value);
+    let unitValue = parseInt(unit[i].value) || 0;
+     let selectValue = parseInt(select[i].value) || 0;
     totalUnits += unitValue;
     totalPoints+= unitValue*selectValue
   }
   
   gPA = totalPoints/totalUnits 
   // console.log(gPA.toFixed(2))
-  // gPA.style.textDecoration = "underline"
-  // gPA.classList.toggle("#message")
+  // let gPADecoration = gPA.style.textDecoration = "underline"
+  // gPA.classList.remove("message")
+  if(totalUnits === 0){
+  message.textContent = "please enter a valid number"
+}else {
+  message.style.display = 'flex'
   message.textContent = `Scholar🙌, Your GPA is ${gPA.toFixed(2)} `
 
 }
 
 
 });
+
+refreshBtn.addEventListener("click", ()=>{
+  location.reload()
+})
+
+

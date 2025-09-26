@@ -56,7 +56,7 @@
 
 #course::placeholder{
   color: white;
-  opacity: 0.5;
+  
 }
 
 .unit {
@@ -132,7 +132,7 @@ color: black;
 
 .resultBtn{
   position: absolute;
-  left: 47%;
+  left: 59%;
   background-color: rgb(63, 63, 156);
   padding: 12px;
   width: fit-content;
@@ -153,10 +153,12 @@ color: black;
 
 #message{
   background-color: white;
-  
-  width:15vw;
+  display: none;
+  justify-content: center;
+  align-items: center;
+  width:fit-content;
  margin: 80px auto;
- height: 10vh;
+ height: fit-content;
  text-align: center;
  border-radius: 20px;
 font-weight: bolder;
@@ -164,3 +166,30 @@ font-size: 19px;
 outline: none;
 }
 
+.refreshBtn{
+    position: absolute;
+  left: 15%;
+  background-color: white;
+  padding: 12px;
+  width: fit-content;
+  border-radius: 20px;
+  border: 1px solid rgb(63, 63, 156);
+  color: rgb(63, 63, 156);
+  opacity: 1;
+  font-weight: bolder;
+  cursor: pointer;
+  font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 20px;
+  word-spacing: 20px;
+  margin-left: 20vw;
+}
+
+ @media (max-width: 480px) {
+.course{
+  margin-bottom: 20px;
+}
+
+  .list{
+    margin-bottom: 10px;
+  }
+} 
